@@ -1,0 +1,78 @@
+PC-9821 z486 MiSTer — Documentation, Hardware Probes, and Dev Tools
+Copyright 2026 Jonathan Frederick and the project's contributors
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+the files the License covers except in compliance with the License. A copy of
+the License is in LICENSE, and at http://www.apache.org/licenses/LICENSE-2.0.
+Unless required by applicable law or agreed to in writing, software distributed
+under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, either express or implied. See the License for the
+specific language governing permissions and limitations under the License.
+
+What the Apache License 2.0 covers: the documentation, hardware-probe programs,
+capture logs, TODO notes, and tooling written for this project (docs/, todo/,
+TODO.md, tools/) — except the parts listed below.
+
+What it does not cover: the parts listed below keep their own licences, stated
+in each part, and this project does not relicense them. Where a file mixes the
+project's own code with code or data from another project, the Apache License
+2.0 covers only the project's own contributions to it; the rest keeps the
+licence its part states (or, for part 2, has no licence confirmed yet).
+
+--------------------------------------------------------------------------------
+1. Zet98_486_MiSTer-derived CPU probe test
+--------------------------------------------------------------------------------
+   tools/hwprobe/cpusuite/triage/tri_div_edges.asm is adapted from
+   Zet98_486_MiSTer (https://github.com/Elrinth/Zet98_486_MiSTer, commit
+   d4a3789), GNU General Public License version 3 or (at your option) any later
+   version; the GPL version 3 text is in LICENSES/GPL-3.0.txt.
+
+--------------------------------------------------------------------------------
+2. Original MiSTer port (surviving portions)
+--------------------------------------------------------------------------------
+   tools/fit/fit_metrics.py retains portions derived from nand2mario's
+   z486_MiSTer port (https://github.com/nand2mario/z486_MiSTer); licence to be
+   confirmed: that repository states no licence, so this project cannot license
+   those portions. The project's Apache License 2.0 grant covers only the
+   project's own contributions to this file.
+
+--------------------------------------------------------------------------------
+3. NP2kai data tables
+--------------------------------------------------------------------------------
+   The port sets of the word-read table (io/iocore16.tbl) from NP2kai
+   (https://github.com/AZO234/NP2kai) are transcribed in:
+   - tools/hwprobe/xe10t/xe10t_decode.py (AU_NP2_TERM)
+   - tools/hwprobe/xe10t/sec_audit.inc
+
+   MIT License
+
+   Copyright (c) 2017 AZO
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+   Other projects (NP2kai, qemu-pc98, MAME, ymfm, nukeykt's YM2608-LLE, ReC98)
+   are cited in comments and documentation as behavioural references only.
+
+--------------------------------------------------------------------------------
+4. Not included
+--------------------------------------------------------------------------------
+   No NEC PC-9821 BIOS, ITF or font ROM, no Yamaha YM2608 rhythm sample ROM,
+   and no disk image is part of this repository. They are copyrighted by their
+   owners and are supplied by the user at run time. NEC, PC-9821 and Yamaha
+   are trademarks of their respective owners.

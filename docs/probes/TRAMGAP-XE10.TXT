@@ -1,0 +1,16 @@
+# TRAMGAP on the Xe10, 2026-12-27: tools/hwprobe/tramgap/tramgap.s via dosrun (seq 35).
+request=0
+seq=35
+last_seq=35
+last_result=1 (chained)
+prov: kernel=7.2.0 uptime_s=48 boot=unknown gap_s=-843834377 prev=dosrun seq=35 wd=120
+resets: SEQ=35 LD=- DL=- END=- FAIL=not-entered(result=1 (chained)) (failed returns 25 of 25 runs)
+=== tramgap.txt
+TRAMGAP 1 - 0xA5000-0xA7FFF gap write/readback (todo/capture-pending/tram-gap-a5000.md)
+A500 init=FF FF wrote=00 FF 55 AA got= FF FF FF FF word(5AA5/A55A)=FFFF FFFF
+A580 init=FF FF wrote=00 FF 55 AA got= FF FF FF FF word(5AA5/A55A)=FFFF FFFF
+A600 init=FF FF wrote=00 FF 55 AA got= FF FF FF FF word(5AA5/A55A)=FFFF FFFF
+A700 init=FF FF wrote=00 FF 55 AA got= FF FF FF FF word(5AA5/A55A)=FFFF FFFF
+A7F0 init=FF FF wrote=00 FF 55 AA got= FF FF FF FF word(5AA5/A55A)=FFFF FFFF
+TRAMGAP done
+dosres: FINISHED

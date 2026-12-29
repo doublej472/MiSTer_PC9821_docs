@@ -1,0 +1,16 @@
+CPUSUITE BEGIN V1 PROGRAMS=13 PASSES=1 PACK=126B55D6
+CPUSUITE CPU ac=1 cpuid=none bda486=0432 detail=dma resetdx=00000432
+tri2_cr3_all FAIL verdict=FF data=0000FFFF eax=000020FF
+tri2_db_rf1 FAIL verdict=FF data=00000046 eax=02F200FF
+tri2_idiv16de FAIL verdict=FF data=BFCC0000 eax=403483FF
+tri2_idiv16r FAIL verdict=FF data=0001FFE2 eax=300000FF
+tri2_idiv32c FAIL verdict=FF data=00000001 eax=100000FF
+tri2_idiv32d FAIL verdict=FF data=FFFFFFE2 eax=100000FF
+tri2_pg_grace1 FAIL verdict=FF data=00000031 eax=000001FF
+tri2_pg_grace2 FAIL verdict=FF data=00000032 eax=000002FF
+tri2_pg_grace3 FAIL verdict=FF data=00000033 eax=000003FF
+tri2_pg_grace8cd FAIL verdict=FF data=00000038 eax=000208FF
+tri2_pg_grace8wb FAIL verdict=FF data=00000038 eax=000108FF
+tri2_priv_invlpg FAIL verdict=FF data=0000AABB eax=0000AAFF
+tri2_rep_flags FAIL verdict=FF data=00460046 eax=044600FF
+CPUSUITE END PASSES=1 RUN=13 PASS=0 FAIL=13
